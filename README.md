@@ -1,14 +1,14 @@
-# Rowan 的 Codex Skills 合集
+# Rowan 的 Skills 合集
 
 [English](README.en.md) · 简体中文
 
-每个 Skill 都有独立的介绍页、使用条件和安装指令。选好工具，把对应的安装指令复制到 Codex 即可。
+我把为不同工具和任务做的 Skill 都放在这里。可以按用途挑选，查看每项支持的工具和平台，再点进介绍页获取安装方法。
 
 [![项目赞助商 OneMux，主流 AI 模型低至1折，点击访问官网](docs/rowan-gauge/onemux-sponsor-zh.png)](https://onemux.net/)
 
-## 可安装的 Skills
+## Skill 目录
 
-| Skill | 用途 | 适用环境 |
+| Skill | 用途 | 适用工具与平台 |
 | --- | --- | --- |
 | [Rowan Gauge](skills/rowan-gauge) | 在聊天输入框下查看输入和输出 Token、缓存读取、上下文余量。支持展开明细。 | Mac 版 Codex，macOS 13+ |
 

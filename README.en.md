@@ -1,14 +1,14 @@
-# Rowan’s Codex Skills
+# Rowan’s Skills Collection
 
 English · [简体中文](README.md)
 
-Choose a skill to see its requirements and instructions. Copy its install prompt into Codex to get started.
+I share skills I build for different tools and tasks here. Browse by use case, check which tools and platforms a skill supports, and open its guide for installation instructions.
 
 [![Project sponsor OneMux. Up to 90% off AI models. Visit OneMux.](docs/rowan-gauge/onemux-sponsor-en.png)](https://onemux.net/)
 
-## Available skills
+## Skill directory
 
-| Skill | What it does | Requirements |
+| Skill | What it does | Tools and platforms |
 | --- | --- | --- |
 | [Rowan Gauge](skills/rowan-gauge/README.en.md) | Shows input and output tokens, cache reads and remaining context below your chat. Click to see the breakdown. | Codex desktop on macOS 13+ |
 

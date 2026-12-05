@@ -10,7 +10,7 @@ I share skills I build for different tools and tasks here. Browse by use case, c
 
 | Skill | What it does | Tools and platforms |
 | --- | --- | --- |
-| [Rowan Gauge](skills/rowan-gauge/README.en.md) | Shows input and output tokens, cache reads and remaining context below your chat. Click to see the breakdown. | Codex desktop on macOS 13+ |
+| [Rowan Gauge](https://github.com/rowanlcky-source/rowan-gauge/blob/main/README.en.md) | Shows input and output tokens, cache reads and remaining context below your chat. Click to see the breakdown. | Codex desktop on macOS 13+ |
 
 ### Rowan Gauge preview
 
@@ -29,5 +29,5 @@ I share skills I build for different tools and tasks here. Browse by use case, c
 Copy this line into a Codex chat on your Mac.
 
 ```text
-Install Rowan Gauge from https://github.com/rowanlcky-source/Skills/tree/main/skills/rowan-gauge and enable the usage bar below the chat input.
+Install Rowan Gauge from https://github.com/rowanlcky-source/rowan-gauge and enable the usage bar below the chat input.
 ```

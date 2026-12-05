@@ -10,7 +10,7 @@
 
 | Skill | 用途 | 适用工具与平台 |
 | --- | --- | --- |
-| [Rowan Gauge](skills/rowan-gauge) | 在聊天输入框下查看输入和输出 Token、缓存读取、上下文余量。支持展开明细。 | Mac 版 Codex，macOS 13+ |
+| [Rowan Gauge](https://github.com/rowanlcky-source/rowan-gauge) | 在聊天输入框下查看输入和输出 Token、缓存读取、上下文余量。支持展开明细。 | Mac 版 Codex，macOS 13+ |
 
 ### Rowan Gauge 用量栏预览
 
@@ -29,5 +29,5 @@
 复制到 Mac 版 Codex 的任意聊天中。
 
 ```text
-请从 https://github.com/rowanlcky-source/Skills/tree/main/skills/rowan-gauge 安装 Rowan Gauge，并启用输入框下方的用量栏。
+请从 https://github.com/rowanlcky-source/rowan-gauge 安装 Rowan Gauge，并启用输入框下方的用量栏。
 ```
